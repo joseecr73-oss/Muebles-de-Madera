@@ -1,0 +1,87 @@
+<!DOCTYPE html><html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muebles de Madera - Catálogo</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+    }
+    header {
+      background: #5a3e2b;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    .container {
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.2s;
+    }
+    .card:hover {
+      transform: scale(1.03);
+    }
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .card-content {
+      padding: 15px;
+    }
+    .card-content h3 {
+      margin: 0 0 10px;
+    }
+    .price {
+      color: #5a3e2b;
+      font-weight: bold;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #333;
+      color: white;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body><header>
+  <h1>Muebles de Madera</h1>
+  <p>Hechos a mano con calidad y dedicación</p>
+</header><section class="container">
+  <div class="card">
+    <img src="https://via.placeholder.com/300" alt="Mesa de madera">
+    <div class="card-content">
+      <h3>Mesa de madera</h3>
+      <p class="price">$2500 MXN</p>
+      <p>Mesa resistente ideal para comedor.</p>
+    </div>
+  </div>  <div class="card">
+    <img src="https://via.placeholder.com/300" alt="Silla de madera">
+    <div class="card-content">
+      <h3>Silla artesanal</h3>
+      <p class="price">$800 MXN</p>
+      <p>Diseño cómodo y elegante.</p>
+    </div>
+  </div>  <div class="card">
+    <img src="https://via.placeholder.com/300" alt="Mueble">
+    <div class="card-content">
+      <h3>Mueble de almacenamiento</h3>
+      <p class="price">$3200 MXN</p>
+      <p>Perfecto para sala o recámara.</p>
+    </div>
+  </div>
+</section><footer>
+  <p>Contacto: 55-0000-0000 | WhatsApp disponible</p>
+</footer></body>
+</html>
